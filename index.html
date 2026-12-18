@@ -1,10 +1,223 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="UTF-8">
-    <title>Test Site - Yuriy</title>
-</head>
-<body>
-    <h1>Привіт! Тестовий сайт zadorozhnyi1969.dpdns.org працює через Cloudflare!</h1>
-</body>
+<!doctype html>
+<html lang="uk" class="scroll-smooth scroll-pt-24">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Юрій Задорожний — IT Support / Junior Cybersecurity Specialist
+    </title>
+    <!-- Підключення Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body
+    class="bg-slate-950 text-slate-200 font-sans antialiased selection:bg-emerald-500 selection:text-slate-950"
+  >
+    <!-- Навігація -->
+    <header
+      class="sticky top-0 z-50 bg-slate-950/80 backdrop-blur border-b border-slate-800"
+    >
+      <div
+        class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center"
+      >
+        <a
+          href="#"
+          class="text-lg font-bold tracking-wider text-emerald-400 font-mono"
+        >
+          &gt;_ YURIY.ZADOROZHNYI
+        </a>
+        <nav class="hidden md:flex space-x-6 text-sm text-slate-400">
+          <a href="#about" class="hover:text-emerald-400 transition"
+            >Про мене</a
+          >
+          <a href="#skills" class="hover:text-emerald-400 transition"
+            >Навички</a
+          >
+          <a href="#labs" class="hover:text-emerald-400 transition"
+            >Лабораторні проєкти</a
+          >
+          <a href="#contact" class="hover:text-emerald-400 transition"
+            >Контакти</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Основний контейнер -->
+    <main class="max-w-5xl mx-auto px-4 py-12 space-y-12 md:space-y-16">
+      <!-- 1. Hero-секція (Головний екран) -->
+      <section id="about">
+        <p class="text-emerald-400 font-mono text-sm mb-2">Вітаю! Мене звати</p>
+        <h1
+          class="text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4"
+        >
+          Юрій Задорожний
+        </h1>
+        <h2 class="text-xl md:text-2xl text-slate-400 font-medium mb-6">
+          IT Support Specialist (Help Desk) / Junior Cybersecurity Analyst
+        </h2>
+        <p class="max-w-2xl text-slate-300 leading-relaxed mb-8">
+          Спеціаліст із технічної підтримки та мережевої безпеки з практичним
+          досвідом діагностики обладнання, адміністрування Linux/Windows-систем
+          та захисту вебдодатків.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a
+            href="#contact"
+            class="px-6 py-3 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold rounded-lg transition"
+          >
+            Зв'язатися зі мною
+          </a>
+          <a
+            href="#labs"
+            class="px-6 py-3 border border-slate-700 hover:border-emerald-400 text-slate-200 rounded-lg transition"
+          >
+            Мої проєкти
+          </a>
+          <a
+            href="./resume.pdf"
+            download="Yuriy_Zadorozhnyi_CV.pdf"
+            class="px-6 py-3 border border-emerald-500/60 hover:bg-emerald-500/10 text-emerald-400 font-semibold rounded-lg transition"
+          >
+            Завантажити CV (PDF)
+          </a>
+        </div>
+      </section>
+
+      <!-- 2. Технічні навички (Skills Grid) -->
+      <section id="skills">
+        <h3
+          class="text-2xl font-bold text-white mb-6 border-l-4 border-emerald-400 pl-3"
+        >
+          Технічний стек
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Картка 1 -->
+          <div class="p-6 bg-slate-900/60 border border-slate-800 rounded-xl">
+            <h4 class="text-emerald-400 font-semibold mb-3">ОС та Сервери</h4>
+            <ul class="space-y-2 text-sm text-slate-300">
+              <li>• Linux (Ubuntu Server, Kali Linux, WSL2)</li>
+              <li>• Windows 10/11, Windows Server 2022</li>
+              <li>• Bash, SSH (Hardening), права доступу</li>
+              <li>• Віртуалізація (VMware, VirtualBox)</li>
+            </ul>
+          </div>
+
+          <!-- Картка 2 -->
+          <div class="p-6 bg-slate-900/60 border border-slate-800 rounded-xl">
+            <h4 class="text-emerald-400 font-semibold mb-3">
+              Мережі та Безпека
+            </h4>
+            <ul class="space-y-2 text-sm text-slate-300">
+              <li>• TCP/IP, DNS, HTTP/HTTPS, TLS</li>
+              <li>• Cloudflare (WAF, SSL/TLS, Zero Trust Tunnel)</li>
+              <li>• Аналіз трафіку (Wireshark), OWASP Top 10</li>
+              <li>• Налаштування роутерів та локальних мереж</li>
+            </ul>
+          </div>
+
+          <!-- Картка 3 -->
+          <div class="p-6 bg-slate-900/60 border border-slate-800 rounded-xl">
+            <h4 class="text-emerald-400 font-semibold mb-3">
+              Підтримка та Розробка
+            </h4>
+            <ul class="space-y-2 text-sm text-slate-300">
+              <li>• Діагностика ПК та радіоелектроніки</li>
+              <li>• Git, GitHub, GitHub Pages</li>
+              <li>• HTML5, CSS3, Tailwind CSS, базовий JS</li>
+              <li>• Технічна документація та звіти</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Практичний досвід та Home Lab (Проєкти) -->
+      <section id="labs">
+        <h3
+          class="text-2xl font-bold text-white mb-6 border-l-4 border-emerald-400 pl-3"
+        >
+          Практичні проєкти та Home Lab
+        </h3>
+        <div class="space-y-4">
+          <!-- Проєкт 1 -->
+          <div
+            class="p-6 bg-slate-900/60 border border-slate-800 rounded-xl hover:border-slate-700 transition"
+          >
+            <div
+              class="flex flex-col md:flex-row md:justify-between md:items-center mb-2"
+            >
+              <h4 class="text-lg font-semibold text-white">
+                Захист вебсайту та керування DNS через Cloudflare
+              </h4>
+              <span
+                class="text-xs font-mono text-emerald-400 bg-emerald-950/60 px-2.5 py-1 rounded mt-2 md:mt-0 w-fit"
+              >
+                Cloudflare • DNS • WAF • HTTPS
+              </span>
+            </div>
+            <p class="text-sm text-slate-400">
+              Делегування власного домену, налаштування CNAME із повним
+              проксіюванням (Full Proxy), примусовий HTTPS (SSL/TLS) та
+              створення правил фаєрволу (WAF) для фільтрації трафіку.
+            </p>
+          </div>
+
+          <!-- Проєкт 2 -->
+          <div
+            class="p-6 bg-slate-900/60 border border-slate-800 rounded-xl hover:border-slate-700 transition"
+          >
+            <div
+              class="flex flex-col md:flex-row md:justify-between md:items-center mb-2"
+            >
+              <h4 class="text-lg font-semibold text-white">
+                Домашній сервер Linux та захищений доступ через Cloudflare
+                Tunnel
+              </h4>
+              <span
+                class="text-xs font-mono text-emerald-400 bg-emerald-950/60 px-2.5 py-1 rounded mt-2 md:mt-0 w-fit"
+              >
+                Ubuntu Server • SSH Hardening • Tunnel
+              </span>
+            </div>
+            <p class="text-sm text-slate-400">
+              Розгортання Ubuntu Server на базі власного заліза, базовий
+              харденінг системи, налаштування мережевої безпеки та віддаленого
+              доступу без відкриття портів на роутері.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Контакти -->
+      <section id="contact" class="border-t border-slate-800">
+        <h3 class="text-2xl font-bold text-white mb-4">Контакти</h3>
+        <p class="text-slate-400 text-sm mb-6">
+          Відкритий до пропозицій на позиції Remote Help Desk, Technical Support
+          Engineer або Junior SOC / Cybersecurity Specialist.
+        </p>
+        <div class="flex flex-wrap gap-6 text-sm font-mono">
+          <a
+            href="mailto:yuriybidjo@gmail.com"
+            class="text-emerald-400 hover:underline"
+            >yuriybidjo@gmail.com</a
+          >
+          <a
+            href="https://github.com"
+            target="_blank"
+            class="text-slate-300 hover:text-emerald-400"
+            >GitHub (@Yuriybidjo)</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- Футер -->
+    <footer
+      class="border-t border-slate-900 py-8 text-center text-xs text-slate-500"
+    >
+      <p>
+        © 2026 Юрій Задорожний. Розміщено на GitHub Pages, захищено Cloudflare
+        WAF & TLS.
+      </p>
+    </footer>
+  </body>
 </html>

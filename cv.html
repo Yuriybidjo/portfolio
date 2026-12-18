@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Резюме — Юрій Задорожний (PDF A4)</title>
+    <!-- Підключення Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+      @media print {
+        body {
+          background: white !important;
+          padding: 0 !important;
+          margin: 0 !important;
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+        }
+        .no-print {
+          display: none !important;
+        }
+        .a4-sheet {
+          box-shadow: none !important;
+          margin: 0 !important;
+          width: 210mm !important;
+          height: 297mm !important;
+        }
+      }
+    </style>
+  </head>
+  <body
+    class="bg-slate-800 py-8 flex flex-col items-center font-sans text-slate-800 antialiased"
+  >
+    <div
+      class="no-print mb-6 flex items-center gap-4 bg-slate-900 text-slate-200 px-6 py-3 rounded-xl shadow-lg border border-slate-700"
+    >
+      <span class="text-sm"
+        >Налаштування друку: <b>Поля — Немає</b>, галочка
+        <b>Фонова графіка</b></span
+      >
+      <button
+        onclick="window.print()"
+        class="px-4 py-2 bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold rounded-lg cursor-pointer transition"
+      >
+        Зберегти PDF (Ctrl + P)
+      </button>
+    </div>
+
+    <div
+      class="a4-sheet w-[210mm] h-[297mm] bg-white shadow-2xl grid grid-cols-12 overflow-hidden"
+    >
+      <!-- Ліва колонка -->
+      <aside
+        class="col-span-4 bg-[#2f453e] text-slate-100 p-6 flex flex-col justify-between text-[11px] leading-snug"
+      >
+        <div class="space-y-4">
+          <div>
+            <h2
+              class="text-xs font-bold uppercase tracking-wider text-emerald-300 border-b border-emerald-700/60 pb-1 mb-2"
+            >
+              Особисті дані
+            </h2>
+            <ul class="space-y-1.5 text-slate-200">
+              <li>
+                <span class="text-emerald-300 font-semibold">Email:</span
+                ><br />yuriybidjo@gmail.com
+              </li>
+              <li>
+                <span class="text-emerald-300 font-semibold">Телефон:</span
+                ><br />066-304-15-72
+              </li>
+              <li>
+                <span class="text-emerald-300 font-semibold">Локація:</span
+                ><br />Кіровоградська обл., Голованівськ (Remote)
+              </li>
+              <li>
+                <span class="text-emerald-300 font-semibold">Портфоліо:</span
+                ><br />zadorozhnyi1969.dpdns.org
+              </li>
+              <li>
+                <span class="text-emerald-300 font-semibold">GitHub:</span
+                ><br />https://github.com/Yuriybidjo
+              </li>
+              <li>
+                <span class="text-emerald-300 font-semibold">Статус:</span
+                ><br />Ветеран / Учасник бойових дій
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2
+              class="text-xs font-bold uppercase tracking-wider text-emerald-300 border-b border-emerald-700/60 pb-1 mb-2"
+            >
+              Навички
+            </h2>
+            <div class="space-y-2">
+              <div>
+                <p class="font-semibold text-white">ОС та віртуалізація:</p>
+                <p class="text-slate-300">
+                  Ubuntu Server, Kali Linux, WSL2, Windows 10/11, Windows Server
+                  2022, VMware, VirtualBox
+                </p>
+              </div>
+              <div>
+                <p class="font-semibold text-white">Мережі та безпека:</p>
+                <p class="text-slate-300">
+                  TCP/IP, DNS, HTTP/HTTPS, SSH Hardening, Cloudflare (WAF,
+                  SSL/TLS, Tunnel), Wireshark, OWASP Top 10
+                </p>
+              </div>
+              <div>
+                <p class="font-semibold text-white">Апаратна частина:</p>
+                <p class="text-slate-300">
+                  Діагностика та ремонт ПК, мережевого обладнання, радіосхем,
+                  імпульсно-інверторних систем, паяння
+                </p>
+              </div>
+              <div>
+                <p class="font-semibold text-white">Веб та інструменти:</p>
+                <p class="text-slate-300">
+                  Git, GitHub, GitHub Pages, HTML5, CSS3, Tailwind CSS, базовий
+                  JS, MOTOTRBO CPS 2.0
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h2
+              class="text-xs font-bold uppercase tracking-wider text-emerald-300 border-b border-emerald-700/60 pb-1 mb-1.5"
+            >
+              Мови
+            </h2>
+            <ul class="space-y-1 text-slate-200">
+              <li>• <b>Українська</b> — рідна</li>
+              <li>
+                • <b>Англійська</b> — технічна документація (у процесі вивчення)
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2
+              class="text-xs font-bold uppercase tracking-wider text-emerald-300 border-b border-emerald-700/60 pb-1 mb-1.5"
+            >
+              Особисті якості
+            </h2>
+            <ul class="space-y-1 text-slate-200">
+              <li>• Дисциплінованість та відповідальність</li>
+              <li>• Аналітичне мислення</li>
+              <li>• Прийняття рішень у критичних ситуаціях</li>
+              <li>• Висока адаптивність до нових технологій</li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="pt-3 border-t border-emerald-700/50 text-[10.5px] text-slate-300"
+        >
+          <span class="text-emerald-300 font-semibold">Хобі:</span> Активний
+          радіоаматор (офіційний позивний <b>UR3VHC</b>).
+        </div>
+      </aside>
+
+      <!-- Права колонка -->
+      <main
+        class="col-span-8 p-7 flex flex-col justify-between text-[11.2px] leading-snug text-slate-700"
+      >
+        <div class="space-y-3.5">
+          <header class="border-b-2 border-[#2f453e] pb-2.5">
+            <h1 class="text-2xl font-extrabold text-[#2f453e] tracking-tight">
+              Юрій Задорожний
+            </h1>
+            <p class="text-sm font-semibold text-emerald-700 mt-0.5">
+              IT Support Specialist (Help Desk) / Junior Cybersecurity
+              Specialist
+            </p>
+          </header>
+
+          <section>
+            <h2
+              class="text-xs font-bold uppercase tracking-wider text-[#2f453e] border-b border-slate-200 pb-1 mb-1.5"
+            >
+              Профіль
+            </h2>
+            <p class="text-slate-700 text-justify">
+              Технічний спеціаліст із понад 16-річним досвідом обслуговування
+              телекомунікаційних систем та практичним військовим досвідом
+              організації зв'язку. Наразі проходжу інтенсивну програму навчання
+              з кібербезпеки від Райффайзен Банку. Поєдную глибокі інженерні
+              знання апаратної частини (діагностика ПК, мережеве обладнання,
+              радіоелектроніка) з навичками адміністрування Linux/Windows,
+              мережевої безпеки та вебтехнологій. Шукаю віддалену позицію
+              <b>IT Support / Help Desk Specialist</b> або
+              <b>Junior Cybersecurity / SOC Analyst</b>.
+            </p>
+          </section>
+
+          <section>
+            <h2
+              class="text-xs font-bold uppercase tracking-wider text-[#2f453e] border-b border-slate-200 pb-1 mb-2"
+            >
+              Освіта та спеціалізовані курси
+            </h2>
+            <div class="space-y-2">
+              <div>
+                <div class="flex justify-between items-baseline">
+                  <h3 class="font-bold text-slate-900">
+                    Програма навчання з кібербезпеки для ветеранів
+                  </h3>
+                  <span class="text-[10.5px] font-semibold text-emerald-700"
+                    >2026 — теперішній час</span
+                  >
+                </div>
+                <p class="text-[10.5px] font-medium text-slate-500">
+                  Raiffeisen Bank (Райффайзен Банк)
+                </p>
+                <ul
+                  class="list-disc list-inside text-slate-700 mt-0.5 space-y-0.5"
+                >
+                  <li>
+                    Адміністрування та захист ОС (Ubuntu Server, Kali Linux,
+                    Windows Server 2022).
+                  </li>
+                  <li>
+                    Мережева безпека, аналіз трафіку (Wireshark), протоколи
+                    TCP/IP, DNS, TLS.
+                  </li>
+                  <li>
+                    Веббезпека (OWASP Top 10), налаштування DNS, SSL/TLS, WAF та
+                    Tunnel у Cloudflare.
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <div class="flex justify-between items-baseline">
+                  <h3 class="font-bold text-slate-900">
+                    Менторська програма: Frontend-розробка
+                  </h3>
+                  <span class="text-[10.5px] font-semibold text-slate-500"
+                    >2025</span
+                  >
+                </div>
+                <p class="text-slate-700">
+                  Верстка адаптивних інтерфейсів (HTML5, CSS3, Tailwind CSS,
+                  базовий JS), робота з Git/GitHub.
+                </p>
+              </div>
+
+              <div>
+                <div class="flex justify-between items-baseline">
+                  <h3 class="font-bold text-slate-900">
+                    Радіомеханік з ремонту та обслуговування радіотелевізійної
+                    апаратури
+                  </h3>
+                  <span class="text-[10.5px] font-semibold text-slate-500"
+                    >2003</span
+                  >
+                </div>
+                <p class="text-[10.5px] text-slate-500">
+                  Кропивницьке вище професійне училище №9
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Досвід роботи -->
+          <section>
+            <h2
+              class="text-xs font-bold uppercase tracking-wider text-[#2f453e] border-b border-slate-200 pb-1 mb-2"
+            >
+              Досвід роботи
+            </h2>
+            <div class="space-y-2.5">
+              <div>
+                <div class="flex justify-between items-baseline">
+                  <h3 class="font-bold text-slate-900">
+                    Старший телефоніст, лінійний наглядач (Молодший сержант)
+                  </h3>
+                  <span class="text-[10.5px] font-semibold text-slate-500"
+                    >2023 — 2025</span
+                  >
+                </div>
+                <p class="text-[10.5px] font-medium text-emerald-800 mb-0.5">
+                  Збройні Сили України
+                </p>
+                <ul class="list-disc list-inside text-slate-700 space-y-0.5">
+                  <li>
+                    Розгортав та підтримував безперебійний зв'язок і передачу
+                    даних між підрозділами в критичних умовах.
+                  </li>
+                  <li>
+                    Проводив монтаж, налаштування та технічне обслуговування
+                    ретрансляторів і периферійного обладнання.
+                  </li>
+                  <li>
+                    Виконував прошивку та конфігурацію цифрових радіостанцій
+                    Motorola та Hytera (MOTOTRBO CPS 2.0).
+                  </li>
+                  <li>
+                    Координував виконання завдань технічного підрозділу на
+                    посаді молодшого сержанта.
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <div class="flex justify-between items-baseline">
+                  <h3 class="font-bold text-slate-900">
+                    Радіомеханік засобів радіомовлення та телебачення
+                  </h3>
+                  <span class="text-[10.5px] font-semibold text-slate-500"
+                    >2003 — 2019</span
+                  >
+                </div>
+                <p class="text-[10.5px] font-medium text-emerald-800 mb-0.5">
+                  Кропивницький ОРТПЦ (ДП «Голованівська радіорелейна станція»)
+                </p>
+                <ul class="list-disc list-inside text-slate-700 space-y-0.5">
+                  <li>
+                    Забезпечував стабільну роботу, профілактику та ремонт
+                    прийомо-передавального і мережевого обладнання.
+                  </li>
+                  <li>
+                    Виконував діагностику, налагодження та компонентний ремонт
+                    складних електронних плат і систем живлення.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        </div>
+        
+        <footer
+          class="border-t border-slate-200 pt-2 text-[10px] text-slate-500 flex justify-between"
+        >
+          <span
+            >Онлайн-портфоліо та лабораторні проєкти:
+            <b>zadorozhnyi1969.dpdns.org</b></span
+          >
+          <span>2026</span>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
